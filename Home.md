@@ -19,4 +19,4 @@ Separator {
 ```
 
 
-![幕張](./makuhari.png)
+![幕張](../makuhari.png)
